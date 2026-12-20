@@ -181,7 +181,8 @@ ferramenta_boa: "a que o técnico usa de verdade, sem manual de 40 páginas"
 Precisa de uma landing page, de um site, ou quer falar de infra e automação? Chama! 👇
 
 <p align="center">
-  <a href="https://github.com/Jitterkkk"><img alt="Me segue no GitHub" src="https://img.shields.io/badge/me_segue_no_GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/bernardobiazus"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" /></a>
+  <a href="mailto:biazusdev@gmail.com"><img alt="E-mail: biazusdev@gmail.com" src="https://img.shields.io/badge/biazusdev@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://jitterkkk.github.io/infra-atlas/"><img alt="Infra Atlas" src="https://img.shields.io/badge/Infra_Atlas-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 </p>
 
