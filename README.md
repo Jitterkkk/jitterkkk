@@ -14,24 +14,9 @@
 
 ---
 
-```console
-bernardo@infra:~$ systemctl status bernardo
-● bernardo.service - Analista de Infraestrutura de TI & Desenvolvedor
-     Loaded: loaded (/etc/systemd/system/bernardo.service; enabled; preset: café)
-     Active: active (running) desde o primeiro "já tentou reiniciar?"
-       Docs: https://jitterkkk.github.io/infra-atlas
-   Main PID: 1337 (infra)
-        CPU: 50% infra · 50% código · 100% curiosidade
-     CGroup: /system.slice/bernardo.service
-             ├─ infra   → redes, servidores, monitoramento e nuvem
-             ├─ dev     → ferramentas pra infra, automação e sites
-             └─ estudos → ADS @ UNICESUMAR · Tecnólogo SENAI-RS
-
-bernardo[1337]: [  OK  ] Alerta do Zabbix tratado antes do cliente ligar
-bernardo[1337]: [  OK  ] Mais uma tarefa manual virou script
-bernardo[1337]: [  OK  ] Landing page no ar
-bernardo[1337]: [ WARN ] Nível de café abaixo do threshold. Reabastecendo...
-```
+<p align="center">
+  <img width="100%" alt="Tela de jogo em pixel art: um computador retrô dançando com um equalizador na tela. Player 1: Bernardo, analista de infra. Classe Infra + Dev; Redes 8, Servidores 8, Zabbix 7, Código 9 e Café no máximo. Press start." src="./assets/player1.svg" />
+</p>
 
 ### 🧑‍💻 Sobre mim
 
