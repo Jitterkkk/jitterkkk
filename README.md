@@ -15,7 +15,7 @@
 ---
 
 <p align="center">
-  <img width="100%" alt="Tela de jogo em pixel art: um computador retrô dançando com um equalizador na tela. Player 1: Bernardo, analista de infra. Classe Infra + Dev; Redes 8, Servidores 8, Zabbix 7, Código 9 e Café no máximo. Press start." src="./assets/player1.svg" />
+  <img width="100%" alt="Tela de jogo em pixel art: um computador retrô dançando com um equalizador na tela. Player 1: Biazus, analista de infra. Classe Infra + Dev; Redes 8, Servidores 8, Zabbix 7, Código 9 e Café no máximo. Press start." src="./assets/player1.svg" />
 </p>
 
 ### 🧑‍💻 Sobre mim
